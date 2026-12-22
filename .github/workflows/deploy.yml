@@ -23,7 +23,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: wiki
-        run: npm install
+        run: npm ci
 
       - name: Build Docusaurus
         working-directory: wiki

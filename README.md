@@ -11,7 +11,7 @@ DPDR Wiki 是一个基于 Docusaurus 构建的静态网站，专注于提供关�
 - **框架**: Docusaurus 3
 - **语言**: TypeScript
 - **部署**: Docker + Nginx
-- **域名**: wiki.depersonalization.site
+- **域名**: wiki.depersonalization.top
 
 ## 快速开始
 
@@ -45,10 +45,18 @@ docs/
 │   ├── diagnostic-criteria.md
 │   └── common-triggers.md
 ├── strategies/       # 应对策略
-│   ├── grounding-techniques.md
+│   ├── landing-techniques.md
 │   ├── therapy-approaches.md
 │   ├── emergency-support.md
 │   └── daily-management.md
+├── references/       # 参考文献
+│   ├── 综述/
+│   ├── 神经影像学/
+│   ├── 机制/
+│   ├── 症状/
+│   ├── 治疗/
+│   ├── 流行病学/
+│   └── 量表/
 ├── resources/        # 资源
 │   ├── reading-list.md
 │   ├── professional-help.md

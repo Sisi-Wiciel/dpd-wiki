@@ -26,7 +26,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/Sisi-Wiciel/dpd-wiki/edit/main/',
+          editUrl: 'https://github.com/Sisi-Wiciel/dpd-wiki/edit/main/wiki/',
           showLastUpdateTime: false,
           showLastUpdateAuthor: false,
         },
@@ -66,6 +66,12 @@ const config: Config = {
         {
           type: 'localeDropdown',
           position: 'right',
+        },
+        {
+          href: 'https://chat.depersonalization.top',
+          position: 'right',
+          label: '🤖 智能问答',
+          'aria-label': 'AI 智能问答',
         },
         {
           href: 'https://github.com/Sisi-Wiciel/dpd-wiki',
@@ -118,6 +124,10 @@ const config: Config = {
             {
               label: 'DPDR Portal',
               href: 'https://home.depersonalization.site',
+            },
+            {
+              label: '🤖 智能问答',
+              href: 'https://chat.depersonalization.top',
             },
           ],
         },

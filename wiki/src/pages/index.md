@@ -31,3 +31,9 @@ DPDR 是 **Depersonalization-Derealization Disorder** 的缩写，指人格解�
 - [现实解体](/docs/symptoms/derealization) - 了解现实解体的表现
 - [诊断标准](/docs/symptoms/diagnostic-criteria) - DSM-5 诊断要点
 - [着陆技术](/docs/strategies/landing-techniques) - 缓解症状的日常方法
+
+## 🤖 AI 智能问答
+
+基于本站知识库内容，提供自然语言问答服务——你可以用中文直接提问关于 DPDR 的问题，AI 会基于 wiki 内容给出回答。
+
+[进入智能问答 →](https://chat.depersonalization.top)
